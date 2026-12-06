@@ -72,6 +72,15 @@ Use `--help` to display the command-line options:
 ```powershell
 python username_finder.py --help
 ```
+add an website by adding the web in --SITES in file 
+
+```{
+  "Example": {
+    "url": "https://example.com/users/{}",
+    "check": "status"
+  }
+}
+```
 
 ## Interpreting results
 
